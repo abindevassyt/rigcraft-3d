@@ -1,0 +1,145 @@
+{
+  "version": "1.1.0",
+  "units": "meters",
+  "anchors": {
+    "scene_root_case": {
+      "parent": "desk_pc_tower",
+      "position": [0.0, 0.0, 0.0],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.0, 0.0, 0.0],
+      "fallback_template": "mid_tower_case"
+    },
+    "case_mobo_standoffs": {
+      "parent": "scene_root_case",
+      "position": [-0.04, 0.04, -0.075],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [-0.22, 0.0, -0.10],
+      "fallback_template": "atx_motherboard"
+    },
+    "mobo_cpu_socket": {
+      "parent": "case_mobo_standoffs",
+      "position": [-0.04, 0.08, -0.052],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.0, 0.06, 0.14],
+      "fallback_template": "cpu_package"
+    },
+    "mobo_cooler_mount": {
+      "parent": "mobo_cpu_socket",
+      "position": [-0.04, 0.08, 0.015],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.0, 0.14, 0.24],
+      "fallback_template": "tower_air_cooler"
+    },
+    "mobo_ram_slot_1_2": {
+      "parent": "case_mobo_standoffs",
+      "position": [0.055, 0.08, -0.045],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.16, 0.08, 0.12],
+      "fallback_template": "dimm_kit"
+    },
+    "mobo_pcie_x16_primary": {
+      "parent": "case_mobo_standoffs",
+      "position": [0.01, -0.055, 0.01],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.18, -0.06, 0.20],
+      "fallback_template": "triple_fan_gpu"
+    },
+    "mobo_m2_slot_1": {
+      "parent": "case_mobo_standoffs",
+      "position": [-0.04, -0.005, -0.055],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [-0.14, -0.02, 0.14],
+      "fallback_template": "m2_nvme_ssd"
+    },
+    "case_psu_bay": {
+      "parent": "scene_root_case",
+      "position": [-0.08, -0.17, 0.0],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [-0.18, -0.14, 0.0],
+      "fallback_template": "atx_psu"
+    },
+    "case_fan_front_1": {
+      "parent": "scene_root_case",
+      "position": [0.205, 0.03, 0.0],
+      "mount_normal": [-1.0, 0.0, 0.0],
+      "airflow": "INTAKE",
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.22, 0.0, 0.0],
+      "fallback_template": "case_fan_120"
+    },
+    "case_fan_top_1": {
+      "parent": "scene_root_case",
+      "position": [0.0, 0.215, 0.0],
+      "mount_normal": [0.0, -1.0, 0.0],
+      "airflow": "EXHAUST",
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.0, 0.20, 0.0],
+      "fallback_template": "case_fan_120"
+    },
+    "case_fan_rear_1": {
+      "parent": "scene_root_case",
+      "position": [-0.195, 0.08, 0.0],
+      "mount_normal": [1.0, 0.0, 0.0],
+      "airflow": "EXHAUST",
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [-0.20, 0.0, 0.0],
+      "fallback_template": "case_fan_120"
+    },
+    "desk_pc_tower": {
+      "parent": "desk_surface",
+      "position": [0.54, 0.23, -0.05],
+      "quaternion": [0.0, -0.25, 0.0, 0.968],
+      "explode_offset": [0.0, 0.0, 0.0],
+      "fallback_template": "mid_tower_case"
+    },
+    "desk_monitor_center": {
+      "parent": "desk_surface",
+      "position": [-0.12, 0.29, -0.22],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.0, 0.14, -0.10],
+      "fallback_template": "flat_monitor_27"
+    },
+    "desk_keyboard_center": {
+      "parent": "desk_surface",
+      "position": [-0.14, 0.01, 0.14],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.0, 0.06, 0.10],
+      "fallback_template": "tkl_keyboard"
+    },
+    "desk_mouse_right": {
+      "parent": "desk_surface",
+      "position": [0.18, 0.01, 0.14],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.08, 0.06, 0.10],
+      "fallback_template": "gaming_mouse"
+    },
+    "desk_headphone_stand": {
+      "parent": "desk_surface",
+      "position": [-0.52, 0.10, 0.04],
+      "quaternion": [0.0, 0.2, 0.0, 0.98],
+      "explode_offset": [-0.12, 0.10, 0.0],
+      "fallback_template": "headphones_stand"
+    },
+    "desk_speakers_lr": {
+      "parent": "desk_surface",
+      "position": [-0.48, 0.09, -0.20],
+      "quaternion": [0.0, 0.12, 0.0, 0.99],
+      "explode_offset": [-0.10, 0.08, 0.0],
+      "fallback_template": "desktop_speakers"
+    },
+    "desk_monitor_top_webcam": {
+      "parent": "desk_monitor_center",
+      "position": [-0.12, 0.50, -0.20],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.0, 0.22, -0.10],
+      "fallback_template": "webcam_bar"
+    },
+    "desk_floor_ups": {
+      "parent": "desk_surface",
+      "position": [0.58, -0.34, -0.10],
+      "quaternion": [0.0, 0.0, 0.0, 1.0],
+      "explode_offset": [0.12, -0.06, 0.0],
+      "fallback_template": "tower_ups"
+    }
+  }
+}
